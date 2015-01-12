@@ -12,4 +12,4 @@ I am making this **clear** and thus **final**..
 * If you want to use some parts of my releases such as scripts tweaks etc etc etc..please ask my permission beforehand and always give proper credit..
 
 
-[back to home](https://github.com/zeroblade1984/HTC-One-M7/wiki)
+[back to home](https://github.com/zeroblade1984/armani_kernel/wiki)
