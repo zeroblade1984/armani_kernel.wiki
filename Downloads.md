@@ -3,6 +3,16 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
+## 01-14-2015
+* Fixed a few compiler warnings
+* Few updates from CAF
+* Added Hotplug driver by @myfluxi
+* CPUFREQ changes (from @faux123)
+* Device configuration updates from CM11 developer
+* Installer runs on Anykernel 2.0 format from @0sm0sis
+
+Download here: [:package:](https://s.basketbuild.com/devs/kairi_zeroblade/Armani)<br>
+
 ## 01-12-2015
 * Initial support for ARMANI
 
