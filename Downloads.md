@@ -3,7 +3,7 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
-## 01-14-2015
+## 01-16-2015
 * Inline updates from CM R16 release
 * Added @franciscofranco's Thermal engine(no more laggy due to thermal throttling)
 * Ramdisk changes based again from CM R16
