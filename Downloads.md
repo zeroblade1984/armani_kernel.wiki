@@ -9,6 +9,7 @@ Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer s
 * Ramdisk changes based again from CM R16
 
 Download here: [:package:](http://d-h.st/8sr)<br>
+Mirror here: [:package:](https://s.basketbuild.com/devs/kairi_zeroblade/Armani)<br>
 
 ## 01-14-2015
 * Fixed a few compiler warnings
