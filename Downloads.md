@@ -4,6 +4,13 @@ Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer s
 
 ***
 ## 01-14-2015
+* Inline updates from CM R16 release
+* Added @franciscofranco's Thermal engine(no more laggy due to thermal throttling)
+* Ramdisk changes based again from CM R16
+
+Download here: [:package:](https://s.basketbuild.com/devs/kairi_zeroblade/Armani)<br>
+
+## 01-14-2015
 * Fixed a few compiler warnings
 * Few updates from CAF
 * Added Hotplug driver by @myfluxi
