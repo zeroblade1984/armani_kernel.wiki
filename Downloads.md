@@ -3,6 +3,13 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
+## 01-18-2015
+* Fix Thermal for Armani
+* Add KCAL Control
+* Minor patch from Linux mainline
+
+Download here: [:package:](https://s.basketbuild.com/devs/kairi_zeroblade/Armani)<br>
+
 ## 01-16-2015
 * Inline updates from CM R16 release
 * Added @franciscofranco's Thermal engine(no more laggy due to thermal throttling)
