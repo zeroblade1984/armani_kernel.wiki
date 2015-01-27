@@ -3,6 +3,15 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
+## 01-27-2015
+* Hotplug Tuning
+* Code derp cleanups
+* Enable -O2 code optimizations
+* Fix vibration control compatibility with Synapse
+* Cleanup Synapse and fix profile save/restore/delete functionality
+
+Download here: [:package:](https://s.basketbuild.com/devs/kairi_zeroblade/Armani)<br>
+
 ## 01-18-2015
 * Fix Thermal for Armani
 * Add KCAL Control
