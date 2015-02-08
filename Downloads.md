@@ -3,6 +3,13 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
+## 02-08-2015
+* Fix screen suspend/resume code
+* Fix erratic log spam from clock.c during suspend
+* This is for CM11-R16 ONLY!! (You have been warned!!)
+
+Download here: [:package:](https://s.basketbuild.com/devs/kairi_zeroblade/Armani)<br>
+
 ## 01-27-2015
 * Hotplug Tuning
 * Code derp cleanups
