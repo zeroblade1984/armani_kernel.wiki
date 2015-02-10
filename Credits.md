@@ -4,6 +4,7 @@ This release would never be possible without the help ,support and sources of th
 * God Almighty
 * My Wife and Son
 * My neighbor for sharing his connection
+* Armani Devs (@fefifofum and @Kra1o5 for device bring-up)
 * Andreilux(wonderful app)
 * All contributors to Linux mainline
 * All Kernel devs from XDA especially from the Armani forums(feifofum, thewisenerd and more!!)
