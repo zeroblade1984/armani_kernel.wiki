@@ -3,6 +3,13 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
+## 02-14-2015
+* Fix Goodix panel too
+* Toolchain maintenance
+* This is for CM11-R16 ONLY!! (You have been warned!!)
+
+Download here: [:package:](https://s.basketbuild.com/devs/kairi_zeroblade/Armani)<br>
+
 ## 02-11-2015
 * Fix for weird battery drain issue
 * Played with GPU throttling
