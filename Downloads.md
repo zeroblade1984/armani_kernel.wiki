@@ -3,6 +3,12 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
+## 02-27-2015
+* Synchronize updates from R20
+* This is for CM11-R19 and R20 ONLY!! (You have been warned!!)
+
+Download here: [:package:](https://s.basketbuild.com/devs/kairi_zeroblade/Armani)<br>
+
 ## 02-21-2015
 * Synchronize updates from R19
 * This is for CM11-R19 ONLY!! (You have been warned!!)
