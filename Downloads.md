@@ -3,6 +3,14 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
+## 03-06-2015
+* Motorola Memcopy optimizations
+* New toolchain build with specific Cortex A7 enhancements
+* Synchronize updates from R22
+* This is for R22 ONLY!! (You have been warned!!)
+
+Download here: [:package:](https://s.basketbuild.com/devs/kairi_zeroblade/Armani)<br>
+
 ## 03-03-2015
 * Synchronize updates from R21
 * This is for R21 ONLY!! (You have been warned!!)
