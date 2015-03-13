@@ -4,6 +4,12 @@ Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer s
 
 ***
 ## 03-12-2015
+* Minor updates from CM11-R23
+* This is for R23 ONLY!! (You have been warned!!)
+
+Download here: [:package:](https://s.basketbuild.com/devs/kairi_zeroblade/Armani)<br>
+
+## 03-12-2015
 * Increase MSM Watchdog pet time
 * Reduce debug logs to avoid watchdog bite
 * Updates to Ondemand
