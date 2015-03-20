@@ -3,6 +3,14 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
+## 03-20-2015
+* Minor updates to my Ondemand
+* Ramdisk updates from CM11-R24
+* Introduce new frequency relation from @stratosk
+* This is for R24 ONLY!! (You have been warned!!)
+
+Download here: [:package:](https://s.basketbuild.com/devs/kairi_zeroblade/Armani)<br>
+
 ## 03-12-2015
 * Minor updates from CM11-R23
 * This is for R23 ONLY!! (You have been warned!!)
