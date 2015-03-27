@@ -3,6 +3,12 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
+## 03-27-2015
+* Update to CM12-R2 changes
+* NEW!! MDSS KCAL control from @savoca
+
+Download here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Armani/)<br>
+
 ## 03-25-2015
 * Update to CM12
 * New WIP project host
