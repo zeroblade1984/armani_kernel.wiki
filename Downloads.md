@@ -3,6 +3,12 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
+## 04-16-2015
+* Updates from CM12.1-R2
+* For CM12.1-R2 only!!
+
+Download here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Armani/)<br>
+
 ## 04-10-2015
 * Updates from CM12.1-R1
 * Compiled with GCC 4.9.x (own build new footprint)
