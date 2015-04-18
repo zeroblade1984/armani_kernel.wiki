@@ -4,6 +4,12 @@ Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer s
 
 ***
 ## 04-16-2015
+* Disable Runtime sharing
+* For CM12.1-R2 only and CM11-R26!!
+
+Download here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Armani/)<br>
+
+## 04-16-2015
 * Updates from CM12.1-R2
 * For CM12.1-R2 only!!
 
