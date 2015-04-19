@@ -3,10 +3,10 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
-## 04-18-2015
+## 04-19-2015
 * Disable Runtime sharing
-* boot.img format flashing
-* For CM12.1-R2 only and CM11-R26!!
+* Universal Kernel format
+* For CM12.1-R2 only and CM11-R26!! (re-release)
 
 Download here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Armani/)<br>
 
