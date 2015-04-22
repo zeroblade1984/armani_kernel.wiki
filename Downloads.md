@@ -7,6 +7,7 @@ Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer s
 * Merge Ramdisk changes from CM12-R3
 * Introduced a hack for turning screen on (when OFF) after plugging a Headset
 * For CM12.1-R3 only and CM11-R26!!
+* Build 18 for CM11 and Build 9 for CM12.1
 
 Download here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Armani/)<br>
 
