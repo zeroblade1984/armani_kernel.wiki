@@ -3,6 +3,13 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
+## 04-28-2015
+* Merge Ramdisk changes from CM12-R4
+* Cherry picked a few commits from Armani Devs kernel source (will add more in a few days time after reviewing some)
+* Build 10 for CM12.1-R4
+
+Download here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Armani/)<br>
+
 ## 04-22-2015
 * Merge Ramdisk changes from CM12-R3
 * Introduced a hack for turning screen on (when OFF) after plugging a Headset
