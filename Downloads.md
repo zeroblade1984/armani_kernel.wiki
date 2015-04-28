@@ -6,6 +6,7 @@ Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer s
 ## 04-28-2015
 * Merge Ramdisk changes from CM12-R4
 * Cherry picked a few commits from Armani Devs kernel source (will add more in a few days time after reviewing some)
+* Built with GCC5.0.1 stable branch
 * Build 10 for CM12.1-R4
 
 Download here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Armani/)<br>
