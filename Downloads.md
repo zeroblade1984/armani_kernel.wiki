@@ -3,6 +3,13 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
+## 05-10-2015
+* Cherry picked a few more commits from Armani Devs kernel source(EXT4, Selinux, Net)
+* Built with GCC5.0.1 stable branch
+* Build 11 for CM12.1-R4 and Build 19 for CM11-R26 respectively
+
+Download here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Armani/)<br>
+
 ## 04-28-2015
 * Merge Ramdisk changes from CM12-R4
 * Cherry picked a few commits from Armani Devs kernel source (will add more in a few days time after reviewing some)
