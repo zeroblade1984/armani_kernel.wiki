@@ -3,6 +3,14 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
+## 05-31-2015
+* Some minor stuff (LEDS)
+* Some Hotplug updates
+* Device configuration updates
+* Build 12 for CM12.1-R8
+
+Download here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Armani/)<br>
+
 ## 05-28-2015
 * ION patches
 * Implement Motorola's LMK routine
