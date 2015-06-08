@@ -3,7 +3,7 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
-## 05-31-2015
+## 06-08-2015
 * CM11: same updates from CM12.1
 * CM11: added MIUI support
 * CM12: updates from Armani devs
