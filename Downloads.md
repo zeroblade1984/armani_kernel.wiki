@@ -4,6 +4,14 @@ Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer s
 
 ***
 ## 05-31-2015
+* CM11: same updates from CM12.1
+* CM11: added MIUI support
+* CM12: updates from Armani devs
+* Build 14 for CM12.1-R9/Build 20 for CM11/Build 1 for MIUI
+
+Download here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Armani/)<br>
+
+## 05-31-2015
 * Some minor stuff (LEDS)
 * Some Hotplug updates
 * Device configuration updates
