@@ -3,6 +3,14 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
+## 07-17-2015
+* CM11/CM12/MIUI: Few patches from Linux Mainline
+* TAMOD Audio controls cleanup
+* GPU boost/OC
+* MIUI: **build3** CM11: **build22** CM12.1: **build16**
+
+Download here: [:package:](https://github.com/zeroblade1984/armani_kernel/releases/tag/stable)<br>
+
 ## 06-30-2015
 * CM11/CM12/MIUI: Few patches from Linux Mainline and CAF
 * TAMOD Audio controls (still a WIP)
