@@ -7,8 +7,6 @@ The kernel is based on stock Xiaomi Source which has a few modifications and add
 * More RAM..
 * Unsecure kernel image..
 * Custom Hotplug algorithm with multi-core efficiency..(Work in Progress)
-* Sweep to wake/sleep..(Work in Progress)
-* Double tap to wake..(Work in Progress):+1: 
 
 ### Development Targets
 This started out as just a personal project that ended up with good results so why not share it..at the same time its a perfect moment to practice some development skills..I am not after the fame/recognition but instead I want people coming in and share the kind of _"user-experience"_ they have after using my work..keeping it simple is the name of my game and simple innovations will be implemented..no hardcore, fancy, broken stuff will be implemented..this is still a personal project so keeping things stable for daily use is the main goal..
