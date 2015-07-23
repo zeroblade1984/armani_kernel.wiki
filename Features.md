@@ -3,7 +3,7 @@ The kernel is based on stock Xiaomi Source which has a few modifications and add
 
 * No long Intro's that will make you fall asleep..
 * Simple and no fancy stuff..(more does not guarantee it's better)
-* Built with my OWN toolchain based on **stable** release of GCC 4.8.x/5.1.x (no fancy heavy beta features..strictly follows Google's standards for toolchain build)
+* Built with my OWN toolchain based on **stable** release of GCC 4.8.x/4.9.x/5.1.x (no fancy heavy beta features..strictly follows Google's standards for toolchain build)
 * More RAM..
 * Unsecure kernel image..
 * Custom Hotplug algorithm with multi-core efficiency..(Work in Progress)
