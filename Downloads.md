@@ -3,6 +3,14 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
+## 07-31-2015
+* CM11/CM12/MIUI: Few patches from Linux Mainline
+* Thermal Cleanup and optimization
+* CONFIG: Disabled CC_STACKPROTECTOR to reduce the sizes a bit and make build leaner
+* MIUI: **build4** CM11: **build23** CM12.1: **build17**
+
+Download here: [:package:](https://github.com/zeroblade1984/armani_kernel/releases/)<br>
+
 ## 07-20-2015
 * Hotfix for the previous builds
 
