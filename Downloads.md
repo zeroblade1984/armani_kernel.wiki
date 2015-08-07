@@ -3,6 +3,13 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
+## 08-08-2015
+* Update GCC5 headers from Mainline 4.0.y
+* New GCC5.2 Toolchain
+* MIUI: **build5** CM11: **build24** CM12.1: **build18**
+
+Download here: [:package:](https://www.androidfilehost.com/?w=files&flid=36727)<br>
+
 ## 07-31-2015
 * CM11/CM12/MIUI: Few patches from Linux Mainline
 * Thermal Cleanup and optimization
