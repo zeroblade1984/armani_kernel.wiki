@@ -3,6 +3,13 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
+## 09-14-2015
+* Update F2FS inline with Armani-Devs
+* Patches from Linux 3.4.y mainline
+* MIUI: **build7** CM11: **build26** CM12.1: **build20**
+
+Download here: [:package:](https://www.androidfilehost.com/?w=files&flid=36727)<br>
+
 ## 08-21-2015
 * 1st of all HAPPY BIRTHDAY TO MY WIFE!!!
 * New GCC5.2 Toolchain
