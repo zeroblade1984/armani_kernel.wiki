@@ -3,6 +3,14 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
+## 10-08-2015
+* Fixed some ramdisk stuff
+* Patches from Armani Devs
+* You are required to wipe Dalvik/Art Cache on this release..else you'll drop dead..
+* MIUI: **build8** CM11: **build27** CM12.1: **build21**
+
+Download here: [:package:](https://www.androidfilehost.com/?w=files&flid=36727)<br>
+
 ## 09-14-2015
 * Update F2FS inline with Armani-Devs
 * Patches from Linux 3.4.y mainline
