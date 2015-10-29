@@ -3,6 +3,13 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
+## 10-29-2015
+* Fixed some ramdisk stuff for MIUI
+* Fixes for Radio driver for MIUI
+* MIUI: **build9** CM11: **build28**
+
+Download here: [:package:](https://www.androidfilehost.com/?w=files&flid=36727)<br>
+
 ## 10-08-2015
 * Fixed some ramdisk stuff
 * Patches from Armani Devs
