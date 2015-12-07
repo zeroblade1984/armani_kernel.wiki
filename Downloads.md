@@ -3,6 +3,11 @@ Section for Downloads and Changelog
 Flash using your custom recovery(CWM/TWRP/PHILZ), I do not use AROMA installer since its prone to hangup at some point during flash that might brick your phone.
 
 ***
+## 12-07-2015
+* Updates
+
+Download here: [:package:](https://www.androidfilehost.com/?w=files&flid=36727)<br>
+
 ## 11-20-2015
 * Inline with new official Source drop from Xiaomi
 * Ramdisk fixes
